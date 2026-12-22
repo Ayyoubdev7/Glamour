@@ -1,5 +1,5 @@
 "use strict";
-const WHATSAPP="+212 660-214493", PRICE=200;
+const WHATSAPP="+212660214493", PRICE=200;
 const form=document.getElementById("order"), color=document.getElementById("color"), minus=document.getElementById("minus"), plus=document.getElementById("plus");
 let quantity=1;
 function update(){document.getElementById("quantity").textContent=quantity;document.getElementById("total").textContent=`${quantity*PRICE} درهم`;minus.disabled=quantity===1;plus.disabled=quantity===10;document.querySelectorAll("[data-product]").forEach(card=>card.classList.toggle("selected",card.dataset.product===color.value));}
